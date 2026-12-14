@@ -1,94 +1,78 @@
-<h1 align="center">Hey there, I'm Parv Gupta 👋</h1>
+# Hi, I'm Parv Gupta 👋
 
-<p align="center">
-  <b>B.E. Computer Science (AI & ML) · Chandigarh University</b><br/>
-  Java • Python • Machine Learning • Full-Stack Dev
-</p>
+**Software Engineer | AI/Machine Learning Engineer**
 
-<p align="center">
-  <a href="https://leetcode.com/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-1683_Rating-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="https://github.com/" target="_blank"><img src="https://img.shields.io/badge/GitHub-parvgupta-181717?style=for-the-badge&logo=github"/></a>
-  <a href="https://linkedin.com/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Parv_Gupta-0A66C2?style=for-the-badge&logo=linkedin"/></a>
-</p>
+I'm a final-year Computer Science (AI & ML Honours) student at Chandigarh University. I build machine learning and generative AI applications in Python, including RAG and LLM-based systems, and I enjoy competitive programming in Java.
 
----
-
-## 🧠 About Me
-
-- 🎓 Pursuing **B.E. Hons. in CS (AI & ML)** at Chandigarh University (2023–2027) — GPA: **7.8**
-- 💡 Interested in building **AI-powered applications** and contributing to high-performance dev teams
-- 🔍 Actively solving algorithmic problems — **200+ problems** on LeetCode & Codeforces
-- 🌐 Currently growing proficiency in **NLP** and **Deep Learning**
-- 🗣️ Maintaining elementary proficiency in **Japanese** (Duolingo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parv-gupta-15147328a/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/parvgupta17/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parvgupta172005@gmail.com)
 
 ---
 
 ## 🛠️ Tech Stack
 
 **Languages**
-`Java` `Python` `C` `C++` `JavaScript` `HTML` `CSS` `SQL`
 
-**Frameworks & Libraries**
-`React.js` `Node.js` `Express.js` `Flask` `TensorFlow` `Scikit-learn`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Databases**
-`MongoDB` `MySQL`
+**AI / Machine Learning**
 
-**Tools**
-`VS Code` `IntelliJ IDEA` `Postman` `Git` `Canva`
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
-**AI / ML**
-`Machine Learning` `Deep Learning` `NLP` `Artificial Intelligence`
+Deep Learning · Generative AI · LLMs · Retrieval-Augmented Generation · Feature Engineering
 
----
+**Data, Backend and Tools**
 
-## 🚀 Projects
-
-### 🔍 Automated Fraud Detection System
-> Python · ML · React.js · Node.js · Express.js · MongoDB · TensorFlow · Scikit-learn
-
-Built an AI-powered system that identifies suspicious financial transactions in real time. Implemented ML models to analyze transaction patterns and detect anomalies with high accuracy, integrated into a full-stack web application.
-
----
-
-### 🚗 EngineIQ — Engine Health Monitoring & Assessment System
-> Python · ML · Flask · MySQL
-
-Uses real-world OBD-II driving data and ML to compute an **Engine Health Index**, detect anomalies, and predict engine risk levels — no hardware or sensors required.
-**Accuracy: 87.3%**
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### 🛍️ Myntra Clone
-> HTML · CSS · JavaScript · React.js · Node.js
+## 🚀 Featured Projects
 
-A responsive e-commerce web app inspired by Myntra. Features product listing, search & filtering, cart management, and user authentication — with a focus on responsive design and smooth UX across devices.
+### Procure IQ: RAG-Based Procurement Assistant
+- Answers procurement policy queries with citation-grounded, hallucination-checked responses
+- Flags non-compliant purchase orders using IsolationForest (12 engineered features, 1,000 records, 62% precision)
+
+`Python` `RAG` `scikit-learn` `Pandas` `Matplotlib`
+
+### EngineIQ: Engine Health Monitoring System
+- Computes an Engine Health Index and detects anomalies from 13+ OBD-II parameters, with no external sensors
+- Reaches 87.3% accuracy in engine risk-level classification
+- Serves results through a Flask app backed by MySQL
+
+`Python` `Pandas` `scikit-learn` `Flask` `MySQL`
+
+### Automated Fraud Transaction Detection
+- Combines IsolationForest with an ensemble classifier to identify suspicious transactions
+- Pairs unsupervised and supervised models to reduce false positives, with support for real-time prediction
+
+`Python` `TensorFlow` `scikit-learn`
 
 ---
 
 ## 🏆 Achievements
 
-- ⚡ Solved **200+ algorithmic problems** on LeetCode & Codeforces
-- 🥇 LeetCode Rating: **1683** — ranked among top participants
-- 🇯🇵 Elementary proficiency in **Japanese** (Duolingo)
-
----
+- 📄 Published research on AI-based fake news and misinformation detection (ICDPN 2026)
+- 💻 250+ problems solved on LeetCode and Codeforces
+- ⭐ LeetCode rating of 1683
 
 ## 📜 Certifications
 
-- ☁️ **Microsoft Azure AI Fundamentals**
-- 🏅 **Google Developers Cloud Arcade**
-- 🐙 **GitHub Foundations**
+- Microsoft Azure AI Fundamentals (AI-900)
+- GitHub Foundations (GH-900)
+- Google Cloud Arcade
 
 ---
 
-## 📫 Get In Touch
-
-- 📧 parvgupta172005@gmail.com
-- 📱 +91 9760047400
-
----
-
-<p align="center">
-  <i>"Building things that think."</i>
-</p>
+📫 **Open to Software Engineer and AI/ML Engineer roles.** Feel free to reach out!
