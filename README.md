@@ -7,7 +7,7 @@
 
 <h1>Hey there, I'm Parv Gupta 👋</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Software+Engineer;AI+and+Machine+Learning+Engineer;Generative+AI+Developer;Competitive+Programmer;Turning+Ideas+Into+Intelligent+Systems" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=AI+and+Machine+Learning+Engineer;Generative+AI+Developer;Competitive+Programmer;Turning+Ideas+Into+Intelligent+Systems" alt="Typing Animation"/>
 
 <br/>
 
