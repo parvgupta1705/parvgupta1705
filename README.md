@@ -250,16 +250,15 @@ Python · Machine Learning · scikit-learn · Flask · MySQL · Pandas
 | :--- | :--- |
 | Programming Languages | Python, Java, C++, SQL |
 | Generative AI | Large Language Models, RAG, Prompt Engineering, Context Grounding |
-| AI Agents | Tool Execution, Bounded Agent Workflows, Human-in-the-Loop |
 | LLM Integration | Gemini API, Claude API, Fallback Mechanisms |
 | Machine Learning | Supervised Learning, Unsupervised Learning, Classification, Isolation Forest |
 | ML Frameworks | TensorFlow, scikit-learn |
 | Backend Engineering | FastAPI, Flask, REST APIs, Java Backend Development |
 | Enterprise Integration | API Integration, System Adapters, Data Normalization, Workflow Automation |
-| Databases | MySQL, SQLite, SQLAlchemy, Relational Database Design |
+| Databases | MySQL, Relational Database Design |
 | Data Engineering | Pandas, NumPy, Feature Engineering, Data Validation |
 | Frontend Development | React, TypeScript, HTML, CSS |
-| Testing & Reliability | Pytest, Playwright, API Testing, Error Handling |
+| Testing & Reliability | Pytest, API Testing, Error Handling |
 | Developer Tools | Git, GitHub, Docker, Maven, Postman |
 | Computer Science | Data Structures, Algorithms, OOP, DBMS |
 
