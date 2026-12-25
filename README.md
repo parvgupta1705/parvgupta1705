@@ -37,10 +37,21 @@ policy questions and identifying anomalous purchase orders.
 [Live Demo](https://procureiq-by-pg.vercel.app/)
 
 ### 02. ORBIT
+
 **Enterprise AI Operations & Integration Platform**
 
-An enterprise-focused application for AI-assisted business
-operations and system integration.
+A governed AI operations platform that integrates simulated enterprise systems, investigates cross-system discrepancies and automates approval-based business workflows.
+
+- AI agents with evidence-grounded investigations
+- ERP and logistics integration adapters
+- Deterministic financial and operational validation
+- Human-in-the-loop approvals and audit trails
+- LLM fallback mechanisms and automated testing
+
+**Stack:** Python, FastAPI, Gemini API, React, TypeScript, SQLAlchemy, Pytest
+
+[Source Code](https://github.com/parvgupta1705/Orbit)
+[Live Demo](https://orbitonly.vercel.app/)
 
 ### 03. Automated Transaction Fraud Detection
 **Financial Risk Intelligence**
