@@ -52,7 +52,7 @@ I am particularly interested in developing AI-powered solutions that integrate w
 | :--- | :--- | :--- |
 | [ORBIT](https://github.com/parvgupta1705/Orbit) | Enterprise Operations | AI Agents, System Integration, Workflow Automation |
 | [ProcureIQ](https://github.com/parvgupta1705/ProcureIQ) | Procurement & Finance | RAG, Compliance, Anomaly Detection |
-| [Transaction Fraud Detection](https://github.com/parvgupta1705/Transaction_Fraud_Detection) | Financial Risk | Machine Learning, Fraud Analytics |
+| [PayGuard](https://github.com/parvgupta1705/PayGuard) | Financial Risk | Machine Learning, Fraud Analytics |
 | LinkForge | Backend Engineering | Java, REST APIs, MySQL |
 | EngineIQ | Predictive Intelligence | Machine Learning, Risk Classification |
 
