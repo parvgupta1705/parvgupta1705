@@ -157,7 +157,7 @@ Python · FastAPI · Claude API · RAG · TF-IDF · Isolation Forest · scikit-l
 
 ---
 
-## 03. Automated Transaction Fraud Detection
+## 03. PayGuard
 
 ### Financial Risk Intelligence System
 
